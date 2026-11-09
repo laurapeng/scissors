@@ -571,7 +571,7 @@ that you’re looking for as well. Using biological background information
 as well as cluster fit heuristics to choose reclustering targets is,
 empirically, a good way to avoid false positives and ensure that your
 reclustering results are biologically meaningful & reproducible. For
-more complex analyses using `scissors` see our manuscript, and don’t
+more complex analyses using SCISSORS, see our manuscript, and don’t
 hesitate to reach out if you’d like help with using the package.
 
 # Contact Information
